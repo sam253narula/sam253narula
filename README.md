@@ -16,7 +16,7 @@
 - 📊 Strong expertise in **Data Engineering, AI/ML, and DevOps**
 - 👨‍🏫 Global Educator with **100,000+ students worldwide**
 - 🏆 AWS & GCP **multi-certified professional**
-- 🥇 *LinkedIn Top Software Project Management Voice for year 2025*
+- 🥇 *LinkedIn Top Software Project Management Voice for years 2024 and 2025*
 
 ---
 
