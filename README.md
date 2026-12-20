@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Samarth Narula</h1>
-<h3 align="center"> Cloud Architect | AI Engineer | Full Stack Developer | Educator</h3>
+<h3 align="center"> Cloud Architect | AI Architect + Forward Deployed Engineer | Full Stack Developer | Educator | Apple App Developer </h3>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/samarth-narula/">
